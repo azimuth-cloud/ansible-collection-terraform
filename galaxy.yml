@@ -13,4 +13,6 @@ license:
 repository: "https://github.com/azimuth-cloud/ansible-collection-terraform"
 
 dependencies:
-  community.general: ">=7.0.0"
+  # Git dependencies must be pinned to a ref
+  # 12.x is the newest series supporting ansible-core 2.17.
+  "git+https://github.com/ansible-collections/community.general.git": "12.6.8"
